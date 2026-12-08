@@ -5,6 +5,8 @@ incremental, interruptible, priority-based rendering.
 
 **Live demo:** [vishal002.github.io/react-fiber-demo](https://vishal002.github.io/react-fiber-demo/)
 
+![Old React blocks input and animation; Fiber keeps typing responsive while rendering](demo3.gif)
+
 ## Run locally
 Requires Node.js 18+.
 
