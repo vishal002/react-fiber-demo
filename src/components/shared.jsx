@@ -32,7 +32,7 @@ export function Pipeline({ stage }) {
 
 export function List({ items, done }) {
   return (
-    <>
+    <div className="list-block">
       <div className="lhead"><span>List</span><span>{done.toLocaleString()} / 5,000</span></div>
       <div className="bar"><i style={{ width: (done / N) * 100 + "%" }} /></div>
       <div className="list">
@@ -43,6 +43,6 @@ export function List({ items, done }) {
           </div>
         )) : <div className="empty">Type to start rendering</div>}
       </div>
-    </>
+    </div>
   );
 }
